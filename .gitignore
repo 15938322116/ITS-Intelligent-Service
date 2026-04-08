@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# Vector Store (too large for git)
+chroma_kb1/
+chroma_db/
+
+# Node.js
+node_modules/
+.vite/
+dist/
+
+# Session & Memory data
+user_memories/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+data/tmp/
