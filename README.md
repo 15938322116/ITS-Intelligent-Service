@@ -118,7 +118,7 @@ ITS-Intelligent-Service/
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/your-username/ITS-Intelligent-Service.git
+git clone https://github.com/15938322116/ITS-Intelligent-Service.git
 cd ITS-Intelligent-Service
 ```
 
